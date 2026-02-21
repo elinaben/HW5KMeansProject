@@ -1,0 +1,11 @@
+.Rproj.user
+.Rhistory
+.RData
+.Rproj.user
+.Ruserdata
+*.Rproj
+.Rcheck/
+*.tar.gz
+*.Rbuildignore
+/src/*.o
+/src/*.so
